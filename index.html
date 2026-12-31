@@ -205,7 +205,7 @@ footer a:hover{color:var(--mavi2)}
 
 @media(max-width:1200px){nav{gap:18px;letter-spacing:.12em}.menu .dgm{display:none}}
 @media(max-width:900px){
-  nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;margin:0;background:rgba(5,6,8,.97);border-bottom:1px solid var(--cizgi);font-size:14px}
+  nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;margin:0;background:#050608;max-height:calc(100vh - 68px);overflow-y:auto;border-bottom:1px solid var(--cizgi);font-size:14px}
   nav.acik{display:flex}
   nav a{padding:16px 24px;border-top:1px solid var(--cizgi)}
   .acici{display:grid}
@@ -555,7 +555,7 @@ document.getElementById('waform').addEventListener('submit',function(e){
   e.preventDefault();say('form');
   var ad=document.getElementById('ad').value.trim(), ilgi=document.getElementById('ilgi').value;
   var m='Merhaba, ben '+ad+'. '+ilgi+' hakkında bilgi almak istiyorum.';
-  window.open('https://wa.me/905385467054?text='+encodeURIComponent(m),'_blank');
+  window.open('https://wa.me/905385467054?text='+encodeURIComponent(m),'_blank','noopener');
 });
 </script>
 </body>
